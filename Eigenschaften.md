@@ -1,0 +1,1 @@
+[Hier](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-properties) gibt es eine Übersicht über die Eigenschaften, die es für die einzelnen Element gibt, bzw. welche in den einzelnen Objekten geändert werden können.
