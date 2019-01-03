@@ -3,6 +3,7 @@ Eine Pageextension wird wie folgt definiert
 `pageextension <ID> <Name> extends <bestehende Seite>`
 
 ###Snippet
+
 Das Snippet liefert bei Erstellen einer Pageextension folgende Vorlage
 ![](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/PageextensionObjekt.png)
 
