@@ -5,9 +5,11 @@ Extensions:
 Extensions sind Erweiterungen für den Code Editor, die die Syntax einer Sprache hinzufügen oder hilfreiche Funktionen zum Funktionsumfang hinzufügen.
 Für die Arbeit mit AL wird die "AL Language" Extension benötigt.
 
-launch.json
+# launch.json
 In der launch.json Datei wird die Verbindung Server angegeben, auf dem sich die Objekte befinden, mit denen man arbeiten möchte
+
 ![](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/launch.json.png)
-app.json
+
+# app.json
 In der App.json Datei werden Informationen zur erstellten Anwendung abgelegt.
 ![](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/app.json.png)
