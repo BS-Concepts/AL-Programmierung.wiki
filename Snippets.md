@@ -1,0 +1,1 @@
+Snippets sind Vorlagen für ganze Objekte oder einzelne Elemente die das schreiben von Programmcode in VS-Code erleichtern.
