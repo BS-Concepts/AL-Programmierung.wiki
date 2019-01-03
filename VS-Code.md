@@ -1,1 +1,2 @@
 Visual Studio Code ist eine Code Editor der Entwicklungsaufgaben wie zum Beispiel Debugging oder Versionskontrolle unterstützt.
+VS-Code ist frei verfügbar und kann von folgender [Seite](https://code.visualstudio.com/) heruntergeladen werden.
