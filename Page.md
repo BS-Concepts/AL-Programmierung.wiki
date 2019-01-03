@@ -7,3 +7,7 @@ Das Snippet liefert bei erstellen einer Seite folgende Vorlage
 
 ### Eigenschaften
 Eigenschaften die für Objekt vom Typ Seite gesetzt werden können
+
+
+***
+weitere Infos gibt es auf in den [Microsoft Docs zum Thema Entwicklung in AL](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-pages-overview)
