@@ -1,13 +1,13 @@
 Eine Table wird wie folgt definiert
 `table <id> <Name>`
 ### Aufbau eines Table-Objektes
-1. Definition des Table-Objektes
-2. Eigenschaften für die Tabelle
-3. Tabellenfelder
-4. Schlüssel
-5. Varaiblen
-6. Trigger
-
+1. Definition des Table-Objektes (1)
+2. Eigenschaften für die Tabelle (2-4)
+3. Tabellenfelder (5-13)
+4. Schlüssel (14-21)
+5. Varaiblen (22-24)
+6. Trigger (25-45)
+(Nummer: Angabe der Zeilen im Bild des Snippet unten)
 ### Snippet
 Das Snippet liefert bei Erstellen einer Table folgende Vorlage
 ![](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/tableObjekt.png)
