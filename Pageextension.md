@@ -2,8 +2,7 @@ Eine Pageextension ist ein Objekt, das ein bestehendes Objekt der Art Seite erwe
 Eine Pageextension wird wie folgt definiert
 `pageextension <ID> <Name> extends <bestehende Seite>`
 
-###Snippet
-
+### Snippet
 Das Snippet liefert bei Erstellen einer Pageextension folgende Vorlage
 ![](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/PageextensionObjekt.png)
 
