@@ -9,6 +9,7 @@ Für die Arbeit mit AL wird die "AL Language" Extension benötigt.
 
 # Erstellen eines neuen Projektes
 Mit der Tastenkombination `Alt + A` und `Alt + L` wird eine neues Projekt gestartet.
+Dieses besteht zunächst aus einer launch.json und einer app.json Datei.
 
 # launch.json
 In der launch.json Datei wird die Verbindung Server angegeben, auf dem sich die Objekte befinden, mit denen man arbeiten möchte
