@@ -16,6 +16,6 @@ In der launch.json Datei wird die Verbindung Server angegeben, auf dem sich die 
 
 ![](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/launch.json.png)
 
-# app.json
+### app.json
 In der App.json Datei werden Informationen zur erstellten Anwendung abgelegt.
 ![](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/app.json.png)
