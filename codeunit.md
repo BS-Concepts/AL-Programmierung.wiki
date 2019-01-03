@@ -4,7 +4,7 @@ Eine Codeunit wird wie folgt definiert
 ### Snippet
 Das Snippet liefert beim Erstellen einer Codeunit folgende Vorlage
 ![](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/codeunitObjekt.png)
-### Eigenschaften
+### [Eigenschaften](https://github.com/BS-Concepts/AL-Programmierung/wiki/Eigenschaften)
 Eine Liste mit allen Möglichen Eigenschaften hier.
 Details zu den Eigenschaften gibt es hier
 
