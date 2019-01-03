@@ -8,7 +8,7 @@ Extensions sind Erweiterungen für den Code Editor, die die Syntax einer Sprache
 Für die Arbeit mit AL wird die "AL Language" Extension benötigt.
 
 # Erstellen eines neuen Projektes
-Mit der Tastenkombination <Alt + A> und <Alt + L> wird eine neues Projekt gestartet.
+Mit der Tastenkombination `Alt + A` und `Alt + L` wird eine neues Projekt gestartet.
 
 # launch.json
 In der launch.json Datei wird die Verbindung Server angegeben, auf dem sich die Objekte befinden, mit denen man arbeiten möchte
