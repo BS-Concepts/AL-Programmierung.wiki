@@ -1,0 +1,1 @@
+Visual Studio Code ist eine Code Editor der Entwicklungsaufgaben wie zum Beispiel Debugging oder Versionskontrolle unterstützt.
