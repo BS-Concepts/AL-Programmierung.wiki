@@ -7,6 +7,7 @@ Eine Table wird wie folgt definiert
 4. Schlüssel (14-21)
 5. Varaiblen (22-24)
 6. Trigger (25-45)
+
 (Nummer: Angabe der Zeilen im Bild des Snippet unten)
 ### Snippet
 Das Snippet liefert bei Erstellen einer Table folgende Vorlage
