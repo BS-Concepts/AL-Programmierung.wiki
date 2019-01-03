@@ -1,8 +1,8 @@
 Folgende Objekte können erstellt werden:
-* Table
-* Tableextension
-* Page
-* Pageextension
-* Codeunit
-* Report
-* XMLPort
+* [Table](https://github.com/BS-Concepts/AL-Programmierung/wiki/Table)
+* [Tableextension](https://github.com/BS-Concepts/AL-Programmierung/wiki/Tableextension)
+* [Page](https://github.com/BS-Concepts/AL-Programmierung/wiki/Page)
+* [Pageextension](https://github.com/BS-Concepts/AL-Programmierung/wiki/Pageextension)
+* [Codeunit](https://github.com/BS-Concepts/AL-Programmierung/wiki/codeunit)
+* [Report](https://github.com/BS-Concepts/AL-Programmierung/wiki/Report)
+* [XMLPort](https://github.com/BS-Concepts/AL-Programmierung/wiki/XMLPort)
