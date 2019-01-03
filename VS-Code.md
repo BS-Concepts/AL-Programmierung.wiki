@@ -1,9 +1,14 @@
 Visual Studio Code ist eine Code Editor der Entwicklungsaufgaben wie zum Beispiel Debugging oder Versionskontrolle unterstützt.
 VS-Code ist frei verfügbar und kann von folgender [Seite](https://code.visualstudio.com/) heruntergeladen werden.
+Beim Starten der Anwendung ergibt sich folgendes Bild
+![](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/VScodehaupt.png)
 
 # Extensions:
 Extensions sind Erweiterungen für den Code Editor, die die Syntax einer Sprache hinzufügen oder hilfreiche Funktionen zum Funktionsumfang hinzufügen.
 Für die Arbeit mit AL wird die "AL Language" Extension benötigt.
+
+# Erstellen eines neuen Projektes
+Mit der Tastenkombination <Alt + A> und <Alt + L> wird eine neues Projekt gestartet.
 
 # launch.json
 In der launch.json Datei wird die Verbindung Server angegeben, auf dem sich die Objekte befinden, mit denen man arbeiten möchte
