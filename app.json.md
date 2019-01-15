@@ -6,3 +6,6 @@ Beispiel einer app.json Datei
 
 Wichtig
 dependencies einfügen falls sich die Anwendung auf andere Erweiterungen bezieht
+
+
+Mehr im [Microsoft Docs Artikel](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-json-files)
