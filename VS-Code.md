@@ -20,3 +20,8 @@ In der launch.json Datei wird die Verbindung Server angegeben, auf dem sich die 
 ### app.json
 In der App.json Datei werden Informationen zur erstellten Anwendung abgelegt.
 ![](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/app.json.png)
+
+
+# Symbols downloaden
+Um sich auf Objekte in der Datenbank beziehen zu können, müssen zuvor noch die Symbols als Referenz heruntergeladen werden. Dies geschieht über den Tastenaufruf `Strg + P` und Auswahl des Befehls `Symbols downloaden`
+
