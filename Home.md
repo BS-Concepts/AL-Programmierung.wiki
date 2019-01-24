@@ -9,26 +9,15 @@ Inhalt des Wikis:
 
 -Visual Studio Code  
 --app.json  
---launch.json
-
---Nützliche Funktionen
-
----Snippets und IntelliSense
-
--Objekte
-
---Page
-
---Pageextension
-
---Table
-
---Tableextension
-
---Report
-
---XMLPort
-
---codunit
-
+--launch.json  
+--Nützliche Funktionen  
+---Snippets und IntelliSense  
+-Objekte  
+--Page  
+--Pageextension  
+--Table  
+--Tableextension  
+--Report  
+--XMLPort  
+--codunit  
 --Objekteigenschaften
