@@ -11,7 +11,7 @@ Diese lässt sich im integrierten Workshop herunterladen. Bei der Arbeit mit fer
 
 # Erstellen eines neuen Projektes
 Mit der Tastenkombination `Alt + A` und `Alt + L` wird eine neues Projekt gestartet.
-Dieses besteht zunächst aus drei Dateien. Einer launch.json und einer app.json Datei, sowie einem pageextension Objekt namens `HelloWorld.al`.  
+Dieses besteht zunächst aus drei Dateien. Einer `launch.json` und einer `app.json` Datei, sowie einem pageextension Objekt namens `HelloWorld.al`.  
 ![Projektstart](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/neues%20Projekt.PNG)
 
 ### launch.json
