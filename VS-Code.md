@@ -30,3 +30,8 @@ Wenn die Symbols erfolgreich heruntergeladen wurden, wird dies in der Konsole au
 ![Symbolsladen erfolgreich](https://github.com/BS-Concepts/https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Symbolsladen_1.PNGAL-Programmierung/blob/master/Bilder/Symbolsladen_1.PNG)
 Außerdem wurde der Ordner `.alpackages` mit den Dateien `Microsoft_Application_<Zahlencode>.app` und `Microsoft_System_<Zahlencode>.app` im Projekt erstellt.  
 ![Symbols Ordner](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/alpackages.PNG)
+
+# Projekt veröffentlichen
+Mit dem Tastenbefehl `Strg`+`F5` wird das Projekt auf dem Server veröffentlich.
+Das erfolgreiche veröffentlichen wird in der VS Code Konsole bestätigt.
+![](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Projektveröffentlicht.PNG)
