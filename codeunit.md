@@ -12,8 +12,7 @@ Eine Codeunit wird wie folgt definiert
 Das Snippet liefert beim Erstellen einer Codeunit folgende Vorlage
 ![](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/codeunitObjekt.png)
 ### [Eigenschaften](https://github.com/BS-Concepts/AL-Programmierung/wiki/Eigenschaften)
-Eine Liste mit allen Möglichen Eigenschaften hier.
-Details zu den Eigenschaften gibt es hier
+Eine Liste mit allen Möglichen Eigenschaften und Details zu diesen gibt es ![hier](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/properties/devenv-codeunit-properties)
 
 ***
 weitere Infos zum Codeunit-Objekt gibt es in den [Microsoft Docs zum Thema "Development in AL - Codeunit Objekt"](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-codeunit-object)
