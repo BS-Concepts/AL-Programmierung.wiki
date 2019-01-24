@@ -7,5 +7,5 @@ Beispiel einer app.json Datei
 Wichtig
 Abhängigkeiten werden benötigt, wenn man sich in seinem Code auf Objekte aus einer anderen Erweiterung bezieht.
 Diese Abhängigkeiten werden in der `app.json`-Datei unter `dependencies` eingefügt.
-
+***
 Mehr im [Microsoft Docs Artikel](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-json-files#Appjson)
