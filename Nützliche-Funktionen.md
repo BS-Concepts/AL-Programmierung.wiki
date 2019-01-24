@@ -4,3 +4,5 @@ Visual Studio Code bietet von sich aus und durch die Erweiterungsmöglichkeit mi
 * [IntelliSense](https://github.com/BS-Concepts/AL-Programmierung/wiki/Snippets-und-IntelliSense)
 * Aufruf verknüpfter Objekte
 * Autoformatierung
+* Go to Definition / Peek Definition
+* 
