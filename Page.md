@@ -1,5 +1,13 @@
 Eine Page wird wie folgt definiert
 `page <ID> <Name>`
+### Aufbau eines Page-Objektes
+1. Definition des Page-Objektes (1)
+2. Eigenschaften für die Page (2-7)
+3. Layout der Page (8-22)
+4. Aktionen (23-28)
+5. Varaiblen (39-41)
+
+(Nummer: Angabe der Zeilen im Bild des Snippet unten)
 
 ### Snippet
 Das Snippet liefert bei erstellen einer Seite folgende Vorlage
