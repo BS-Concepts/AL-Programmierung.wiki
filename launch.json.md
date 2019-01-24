@@ -8,3 +8,5 @@ In ihr werden die Verbindungsinformationen zu dem Server angegeben.
 Weitere Optionen für die Launch.json Datei (im Falle eines lokalen Servers)
 
 ![](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/launchjson%20Einstellungen.png)
+***
+Mehr im [Microsoft Docs Artikel](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-json-files#Launchjson)
