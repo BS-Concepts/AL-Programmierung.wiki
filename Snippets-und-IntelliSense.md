@@ -7,3 +7,5 @@ So erstellt `tpage` die Vorlage für das Page-Objekt und `ttable` die Vorlage f�
 
 # IntelliSense
 IntelliSense ist eine Autovervollständigung in VS-Code, die sich bei Bedarf durch die Kombination `Strg`+`Leertaste` aktivieren lässt.
+![](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/IntellsSense.PNG)
+IntelliSense schlägt auch Snippets vor wie in dem Bild zu sehen ist (ttrigger)
