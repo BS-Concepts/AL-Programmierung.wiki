@@ -2,6 +2,7 @@ Visual Studio Code ist eine Code Editor der Entwicklungsaufgaben wie zum Beispie
 VS-Code ist frei verfügbar und kann von folgender [Seite](https://code.visualstudio.com/) heruntergeladen werden.
 Beim Starten der Anwendung ergibt sich folgendes Bild
 ![](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/VScodehaupt.png)
+Der Funktionsumfang des Editors lässt sich mit Extensions erweitern.
 
 # Extensions:
 Extensions sind Erweiterungen für den Code Editor, die die Syntax einer Sprache hinzufügen oder hilfreiche Funktionen zum Funktionsumfang hinzufügen.
@@ -24,4 +25,4 @@ In der App.json Datei werden Informationen zur erstellten Anwendung abgelegt.
 
 # Symbols downloaden
 Um sich auf Objekte in der Datenbank beziehen zu können, müssen zuvor noch die Symbols als Referenz heruntergeladen werden. Dies geschieht über den Tastenaufruf `Strg + P` und Auswahl des Befehls `Symbols downloaden`
-
+Das die Symbols erfolgreich heruntergeladen wurden, sieht man daran, dass die zwei Ordner `` und `` im Projekt erstellt wurden. 
