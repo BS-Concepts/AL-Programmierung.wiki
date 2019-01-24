@@ -10,7 +10,7 @@ Inhalt des Wikis:
 -[Visual Studio Code](https://github.com/BS-Concepts/AL-Programmierung/wiki/VS-Code)  
 --[app.json](https://github.com/BS-Concepts/AL-Programmierung/wiki/app.json)  
 --[launch.json](https://github.com/BS-Concepts/AL-Programmierung/wiki/launch.json)  
---[Nützliche Funktionen](https://github.com/BS-Concepts/AL-Programmierung/wiki/Nützliche Funktionen)  
+--[NützlicheFunktionen](https://github.com/BS-Concepts/AL-Programmierung/wiki/Nützliche Funktionen)  
 ---[Snippets und IntelliSense](https://github.com/BS-Concepts/AL-Programmierung/wiki/Snippets und IntelliSense)  
 -[Objekte](https://github.com/BS-Concepts/AL-Programmierung/wiki/Objekte)  
 --[Page](https://github.com/BS-Concepts/AL-Programmierung/wiki/Page)  
