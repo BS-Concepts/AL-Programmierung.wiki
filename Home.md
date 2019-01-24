@@ -7,10 +7,8 @@ Anschließend können wir mit der Erstellung und Bearbeitung unserer [Objekte](h
 ***
 Inhalt des Wikis:
 
--Visual Studio Code
-
---app.json
-
+-Visual Studio Code  
+--app.json  
 --launch.json
 
 --Nützliche Funktionen
