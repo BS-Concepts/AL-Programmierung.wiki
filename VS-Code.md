@@ -14,7 +14,7 @@ Mit der Tastenkombination `Alt + A` und `Alt + L` wird eine neues Projekt gestar
 Dieses besteht zunächst aus einer launch.json und einer app.json Datei.
 
 ### launch.json
-In der [launch.json](https://github.com/BS-Concepts/AL-Programmierung/wiki/launch.json) Datei wird die Verbindung zum Server angegeben, auf dem die Extension ausgeführt werden soll. Hierbei gibt es zwei verschiedene Konfigurationen, eine im Falle das die Extension auf einem lokalem Server veröffentlciht wird und eine für den Fall, dass die Extension in der Cloud veröffentlicht wird.
+In der [launch.json](https://github.com/BS-Concepts/AL-Programmierung/wiki/launch.json) Datei wird die Verbindung zum Server angegeben, auf dem die Extension ausgeführt werden soll. Hierbei gibt es zwei verschiedene Konfigurationen, eine im Falle das die Extension auf einem lokalem Server veröffentlciht wird und eine für den Fall, dass die Extension in der Cloud veröffentlicht wird.  
 ![](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/launch.json.png)
 
 ### app.json
