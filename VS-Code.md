@@ -7,7 +7,7 @@ Der Funktionsumfang des Editors lässt sich mit Extensions erweitern.
 # Extensions:
 Extensions sind Erweiterungen für den Code Editor, die die Syntax einer Sprache hinzufügen oder hilfreiche Funktionen zum Funktionsumfang hinzufügen.
 Für die Arbeit mit AL wird die "AL Language" Extension benötigt.
-Diese lässt sich im integrierten Workshop herunterladen. Bei der Arbeit Bei der Arbeit mit fertigen Systemen (zum Beispiel Docker Container) wird die "AL Language" Extension meistens mitgeliefert (.vsix-Datei).
+Diese lässt sich im integrierten Workshop herunterladen. Bei der Arbeit mit fertigen Systemen (zum Beispiel Docker Container) wird die "AL Language" Extension meistens mitgeliefert (.vsix-Datei).
 
 # Erstellen eines neuen Projektes
 Mit der Tastenkombination `Alt + A` und `Alt + L` wird eine neues Projekt gestartet.
