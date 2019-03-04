@@ -23,4 +23,4 @@ Inhalt des Wikis:
 --[Report](https://github.com/BS-Concepts/AL-Programmierung/wiki/Report)  
 --[XMLPort](https://github.com/BS-Concepts/AL-Programmierung/wiki/XMLPort)  
 --[codunit](https://github.com/BS-Concepts/AL-Programmierung/wiki/codeunit)  
---[Objekteigenschaften](https://github.com/BS-Concepts/AL-Programmierung/wiki/Objekteigenschaften)
+--[Objekteigenschaften](https://github.com/BS-Concepts/AL-Programmierung/wiki/Eigenschaften)
