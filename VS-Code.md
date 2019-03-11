@@ -27,7 +27,7 @@ In der [app.json](https://github.com/BS-Concepts/AL-Programmierung/wiki/app.json
 Um sich auf Objekte in der Datenbank beziehen zu können, müssen zuvor noch die Symbols als Referenz heruntergeladen werden. Dies geschieht über den Tastenaufruf `Strg + P` und Auswahl des Befehls `Symbols downloaden`
 
 Wenn die Symbols erfolgreich heruntergeladen wurden, wird dies in der Konsole ausgegeben  
-![Symbolsladen erfolgreich](https://github.com/BS-Concepts/https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Symbolsladen_1.PNG)
+![Symbolsladen erfolgreich](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Symbolsladen_1.PNG)
 Außerdem wurde der Ordner `.alpackages` mit den Dateien `Microsoft_Application_<Zahlencode>.app` und `Microsoft_System_<Zahlencode>.app` im Projekt erstellt.  
 ![Symbols Ordner](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/alpackages.PNG)
 
