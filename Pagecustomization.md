@@ -1,14 +1,13 @@
-Die Pagecustomization ist ein Objekt, das ein bestehendes Objekt der Art Seite erweitert. Eine Pageextension wird wie folgt definiert 'pagecustomization <Name> customizes <bestehende Seite>'
-
+Die Pagecustomization ist ein Objekt, das ein bestehendes Objekt der Art Seite erweitert.
+Eine Pageextension wird wie folgt definiert
+'pagecustomization <Name> customizes <bestehende Seite>'
 ### Aufbau eines Pagecustomization-Objektes
-
 1. Definition des Pagecustomization-Objektes (1)
-
 2. Änderung am Layout (2-7)
-
 3. Änderung an den Aktionen (8-12)
 
 (Nummer: Angabe der Zeilen im Bild des Snippet unten)
+
 ### Snippet
 Das Snippet liefert bei Erstellen einer Pageextension folgende Vorlage
 ![](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/PagecustomizationObjekt.PNG)
