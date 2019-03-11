@@ -16,16 +16,12 @@ Beschreibung der Anwendungserweiterung
 Version der Anwendungserweiterung  
 (14) "dependencies":
 Hier steht ob das Projekt von Objekten anderer Projekte abhängig ist (auf diese zugreift).
-Eingetragen wird dies durch die folgenden Werte (ID, Name, Publisher und Version) der zugegriffenen App.
+Eingetragen wird dies durch die folgenden Werte (ID, Name, Publisher und Version) der zugegriffenen App.  
 ![](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/dependencies.PNG)  
-
 (18) "idRange":
 Gibt an in welchem Bereich sich die ID's der erstellten Objekte bewegen dürfen.  
 (22) "runtime":
 Gibt die Business Central Version an, die verwendet wird.  
 
-Wichtig
-Abhängigkeiten werden benötigt, wenn man sich in seinem Code auf Objekte aus einer anderen Erweiterung bezieht.
-Diese Abhängigkeiten werden in der `app.json`-Datei unter `dependencies` eingefügt.
 ***
 Mehr im [Microsoft Docs Artikel](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-json-files#Appjson)
