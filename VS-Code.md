@@ -22,6 +22,8 @@ Der Workshop ist hier zu finden.
 Im Suchfeld kann nun nach Erweiterungen gesucht werden.
 ![Bild des Marketplace]()
 
+Eine Liste mit hilfreichen Erweiterungen und deren Funktionen sind [hier]() zu finden.
+
 # Erstellen eines neuen Projektes
 Mit der Tastenkombination `Alt + A` und `Alt + L` wird eine neues Projekt gestartet.
 Dieses besteht zunächst aus drei Dateien. Einer `launch.json` und einer `app.json` Datei, sowie einem pageextension Objekt namens `HelloWorld.al`.  
