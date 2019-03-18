@@ -7,8 +7,11 @@ Der Funktionsumfang des Editors lässt sich mit Extensions erweitern.
 
 Hinweis:  
 Um VS-Code nutzen zu können muss die Servereinstellung angepasst werden.
-Hierzu die Datei `Microsoft.Dynamics.Nav.Server.exe.config` öffnen und den Wert
-`<NetFx40_LegacySecurityPolicy enabled="true" />` auf `false` setzen.
+Hierzu die Datei  
+`Microsoft.Dynamics.Nav.Server.exe.config`  
+öffnen und den Wert
+`<NetFx40_LegacySecurityPolicy enabled="true" />`  
+auf `false` setzen.
 
 # Extensions:
 Extensions sind Erweiterungen für den Code Editor, die die Syntax einer Sprache hinzufügen oder hilfreiche Funktionen zum Funktionsumfang hinzufügen.
