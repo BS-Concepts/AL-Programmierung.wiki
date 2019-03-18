@@ -12,15 +12,18 @@ anschließend muss man Auswählen, ob das Snippet auf eine Sprache begrenzt oder
 ![Bild der Auswahl](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Snippet3.PNG)
 
 
-Der Code des Snippets ist aus wenigen Zeilen aufgebaut  
+### Der Code des Snippets ist aus wenigen Zeilen aufgebaut  
 ![Snippet Code](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Snippet.PNG)  
-`1.Zeile`     : Hier steht der Name des Snippets  
-`Prefix`      : Hier steht der Begriff über den das Snippet aufgerufen wird  
-`Body`        : Hier steht der Inhalt des Snippets  
+`1.Zeile` : Hier steht der Name des Snippets  
+`Prefix` : Hier steht der Begriff über den das Snippet aufgerufen wird  
+`Body` : Hier steht der Inhalt des Snippets  
 `Description` : Beschreibung des Snippets (wird in IntelliSense angezeigt)
 
-Beispiel eines selbst erstellten Snippets
+### Beispiel eines selbst erstellten Snippets
 
-![Snippet Code](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/SnippetBeispiel.PNG)
-![Snippet Code](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/SnippetBeispiel2.PNG)
+Code des Snippets, gespeichert als "al.json" (Sprachbezogenes Snippet)  
+![Snippet Code](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/SnippetBeispiel.PNG)  
+Erstellen einer neuen Datei und Aufruf des neuen Snippets über IntelliSense  
+![Snippet Code](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/SnippetBeispiel2.PNG)  
+Code in der neuen Datei nach Auswahl des Snippets
 ![Snippet Code](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/SnippetBeispiel3.PNG)
