@@ -12,6 +12,7 @@ Inhalt des Wikis:
 --[launch.json](https://github.com/BS-Concepts/AL-Programmierung/wiki/launch.json)  
 --[Nützliche Funktionen](https://github.com/BS-Concepts/AL-Programmierung/wiki/Nützliche-Funktionen)  
 ----[Snippets und IntelliSense](https://github.com/BS-Concepts/AL-Programmierung/wiki/Snippets-und-IntelliSense)  
+------[Snippets](https://github.com/BS-Concepts/AL-Programmierung/wiki/Snippets)  
 ----[Autoformatierung](https://github.com/BS-Concepts/AL-Programmierung/wiki/Autoformatierung)  
 ----[Go to Definition und Peek Definition](https://github.com/BS-Concepts/AL-Programmierung/wiki/Go-to-Definition-und-Peek-Definition)  
 --[Hinweise zum Programmieren](https://github.com/BS-Concepts/AL-Programmierung/wiki/Hinweise-zum-Programmieren)  
