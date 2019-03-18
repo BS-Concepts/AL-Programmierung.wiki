@@ -16,7 +16,11 @@ auf `"false"` setzen.
 # Extensions:
 Extensions sind Erweiterungen für den Code Editor, die die Syntax einer Sprache hinzufügen oder hilfreiche Funktionen zum Funktionsumfang hinzufügen.
 Für die Arbeit mit AL wird die "AL Language" Extension benötigt.
-Diese lässt sich im integrierten Workshop herunterladen. Bei der Arbeit mit fertigen Systemen (zum Beispiel Docker Container) wird die "AL Language" Extension meistens mitgeliefert (.vsix-Datei).
+Diese lässt sich im integrierten Marketplace herunterladen. Bei der Arbeit mit fertigen Systemen (zum Beispiel Docker Container) wird die "AL Language" Extension meistens mitgeliefert (.vsix-Datei).
+Der Workshop ist hier zu finden.
+![Navigation zum Workshop]()
+Im Suchfeld kann nun nach Erweiterungen gesucht werden.
+![Bild des Marketplace]()
 
 # Erstellen eines neuen Projektes
 Mit der Tastenkombination `Alt + A` und `Alt + L` wird eine neues Projekt gestartet.
