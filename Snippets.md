@@ -14,6 +14,9 @@ anschließend muss man Auswählen, ob das Snippet auf eine Sprache begrenzt oder
 
 ### Der Code des Snippets ist aus wenigen Zeilen aufgebaut  
 ![Snippet Code](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Snippet.PNG)  
+
+***
+Weitere Infos zum Erstellen von Snippets gibt [hier](https://code.visualstudio.com/docs/editor/userdefinedsnippets)
 `1.Zeile` : Hier steht der Name des Snippets  
 `Prefix` : Hier steht der Begriff über den das Snippet aufgerufen wird  
 `Body` : Hier steht der Inhalt des Snippets  
