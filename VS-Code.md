@@ -9,7 +9,7 @@ Hinweis:
 Um VS-Code nutzen zu können muss die Servereinstellung angepasst werden.
 Hierzu die Datei  
 `Microsoft.Dynamics.Nav.Server.exe.config`  
-öffnen und den Wert
+öffnen und den Wert  
 `<NetFx40_LegacySecurityPolicy enabled="true" />`  
 auf `false` setzen.
 
