@@ -30,3 +30,6 @@ Erstellen einer neuen Datei und Aufruf des neuen Snippets über IntelliSense
 ![Snippet Code](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/SnippetBeispiel2.PNG)  
 Code in der neuen Datei nach Auswahl des Snippets
 ![Snippet Code](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/SnippetBeispiel3.PNG)
+
+***
+Weitere Informationen zu Eigenen Snippets gibt es [hier](https://code.visualstudio.com/docs/editor/userdefinedsnippets)
