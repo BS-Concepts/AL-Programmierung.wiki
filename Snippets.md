@@ -1,23 +1,22 @@
-Snippets:
-
 Snippets sind vorgefertigte Codevorlagen, mit denen sich das Erstellen von Objekten oder Code-Elementen beschleunigen lässt.
 Snippets sind über die IntelliSense Auswahl über einen hinterlegten Namen zu finden.
 Es ist möglich, eigene Snippets zu erstellen.
 
 # Snippets selber anlegen
 Das Erstellen benutzergenerierter Snippets erfolgt über
-`File>Preferences>User Snippets`
-![Bild des Menüs](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Snippet2.PNG)
+
+`File>Preferences>User Snippets`  
+![Bild des Menüs](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Snippet2.PNG)  
 anschließend muss man Auswählen, ob das Snippet auf eine Sprache begrenzt oder global gelten soll.
 
 ![Bild der Auswahl](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Snippet3.PNG)
 
 
-Der Code des Snippets ist aus wenigen Zeilen aufgebaut
+Der Code des Snippets ist aus wenigen Zeilen aufgebaut  
 ![Snippet Code](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Snippet.PNG)
-`1.Zeile` : Hier steht der Name des Snippets
-`Prefix` : Hier steht der Begriff über den das Snippet aufgerufen wird
-`Body` : Hier steht der Inhalt des Snippets
+`1.Zeile` : Hier steht der Name des Snippets  
+`Prefix` : Hier steht der Begriff über den das Snippet aufgerufen wird  
+`Body` : Hier steht der Inhalt des Snippets  
 `Description` : Beschreibung des Snippets (wird in IntelliSense angezeigt)
 
 Beispiel eines selbst erstellten Snippets
