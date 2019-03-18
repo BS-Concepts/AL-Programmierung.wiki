@@ -11,7 +11,7 @@ Hierzu die Datei
 `Microsoft.Dynamics.Nav.Server.exe.config`  
 öffnen und den Wert  
 `<NetFx40_LegacySecurityPolicy enabled="true" />`  
-auf `false` setzen.
+auf `"false"` setzen.
 
 # Extensions:
 Extensions sind Erweiterungen für den Code Editor, die die Syntax einer Sprache hinzufügen oder hilfreiche Funktionen zum Funktionsumfang hinzufügen.
