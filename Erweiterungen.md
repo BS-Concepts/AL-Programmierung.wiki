@@ -19,31 +19,34 @@ Hier ist eine Liste mit hilfreichen Erweiterungen und eine kurze Beschreibung vo
 
 # 4. AL Code Outline
 
-Diese nützliche Erweiterung bringt unter anderem den " AL Object Browser" mit sich.
-Mit diesem lässt sich einsehen, welche Objekte in den *.app-Dateien enthalten sind.
-Hierzu einfach im .alpackages-Ordner eine der *.app-Dateien mit einem Rechtsklick auswählen und "Open in AL Object Browser" auswählen. ![Bild des Mausmenüs](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Bild%20des%20Mausmenüs.PNG)
-Hier kann man nun auf der Linken Seite auf die einzelnen Objekttypen filtern.
-![Objektbrowser](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Objektbrowser.PNG)
-Anschließend öffnet sich die folgende Liste
-
-![Bild der Objektliste_tables](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Objektliste_tables.PNG)
-Ein Rechtsklick auf ein Objekt öffnet ein Aktionsmenü
-![Aktionsmenü bei Rechtsklick](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Aktionsmenü%20bei%20Rechtsklick.PNG)
+Diese nützliche Erweiterung bringt unter anderem den "AL Object Browser" mit sich.
+Mit diesem lässt sich einsehen, welche Objekte in den `*.app`-Dateien enthalten sind.
+Hierzu einfach im `.alpackages`-Ordner eine der `*.app`-Dateien mit einem Rechtsklick auswählen und "Open in AL Object Browser" auswählen.  
+![Bild des Mausmenüs](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Bild%20des%20Mausmenüs.PNG)  
+Hier kann man nun auf der Linken Seite auf die einzelnen Objekttypen filtern.  
+![Objektbrowser](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Objektbrowser.PNG)  
+Anschließend öffnet sich die folgende Liste.  
+![Bild der Objektliste_tables](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Objektliste_tables.PNG)  
+Ein Rechtsklick auf ein Objekt öffnet ein Aktionsmenü  
+![Aktionsmenü bei Rechtsklick](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Aktionsmenü%20bei%20Rechtsklick.PNG)  
 Die aufgelisteten Aktionen sind je nach ausgewähltem Objekt verfügbar
-Dieses Aktionsmenü ist in drei Teile geteilt.
-Teil 1:
--Run in Web Client
-Teil 2:
--New Card Page
-...
-Teil 3:
--New Table Extension
-Im ersten Teil lässt sich das Objekt direkt im Webclient ausführen.
-![Bild Optionsauswahl](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Bild%20Otionsauswahl.PNG)
-![Web Client Portabfrage](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Bild%20Otionsauswahl_2.PNG)
-![Bild des WebClients](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Bild%20im%20Webclient.PNG)
-Im zweiten Teil lässt sich basierend auf dem ausgewähltem Objekt ein neues Objekt erstellen
-![Beispielbilder]()
+Dieses Aktionsmenü ist in drei Teile geteilt.  
+
+Teil 1:  
+-Run in Web Client  
+Teil 2:  
+-New Card Page  
+-New List Page  
+-New Report  
+-New Xml Port  
+-New Query  
+Teil 3:  
+-New Table Extension  
+
+Im ersten Teil lässt sich das Objekt direkt im Webclient ausführen.  
+![Bild Optionsauswahl](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Bild%20Otionsauswahl.PNG)  
+![Web Client Portabfrage](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Bild%20Otionsauswahl_2.PNG)  
+![Bild des WebClients](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Bild%20im%20Webclient.PNG)  
+Im zweiten Teil lässt sich basierend auf dem ausgewähltem Objekt ein neues Objekt erstellen  
 
 Im dritten Teil lässt zu dem ausgewähltem Objekt eine Extension erstellen (nur bei Table- und Page-Objekten)
-![Beispielbilder]()
