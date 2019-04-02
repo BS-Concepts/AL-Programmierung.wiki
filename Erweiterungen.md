@@ -10,7 +10,7 @@ Hier ist eine Liste mit hilfreichen Erweiterungen und eine kurze Beschreibung vo
 3. AL Snippets
 -Liefert weitere Codevorlagen, die das Programmieren beschleunigen
 
-4. AL Code Outline
+4. AL Code Outline [-->](https://github.com/BS-Concepts/AL-Programmierung/wiki/Erweiterungen#4-al-code-outline)
 -erlaubt es die Symbols der symbol reference packages einzusehen
 -Ergänzt einen Object Browser
 
