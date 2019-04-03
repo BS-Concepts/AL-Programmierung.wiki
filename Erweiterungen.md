@@ -1,7 +1,7 @@
 Hier ist eine Liste mit hilfreichen Erweiterungen und eine kurze Beschreibung von diesen.
 
 ***
-1. AL Language  
+1. AL Language [-->](https://github.com/BS-Concepts/AL-Programmierung/wiki/Erweiterungen#1-al-language)  
 -Notwendig um die Sprache (AL) in VS-Code zu unterstützen
 
 2. AL Variable Helper  
@@ -16,7 +16,14 @@ Hier ist eine Liste mit hilfreichen Erweiterungen und eine kurze Beschreibung vo
 
 
 ***
+# AL Language
 
+Diese Erweiterungen ermöglicht es Visual Studio Code AL-Code zu verstehen und mit diesem Extension für Dynamics 365 Business Central zu schreiben.  
+Sie beinhaltet:  
+* Unterstützung durch IntelliSense, Syntax hervorheben und Formatierung
+* 
+* Snippets für die folgenden Objekte
+** d
 # 4. AL Code Outline
 
 Diese nützliche Erweiterung bringt unter anderem den "AL Object Browser" mit sich.
