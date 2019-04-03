@@ -23,7 +23,7 @@ Sie beinhaltet:
 * Unterstützung durch IntelliSense, Syntax hervorheben und Formatierung
 * 
 * Snippets für die folgenden Objekte
-* * fee
+** fee
 # 4. AL Code Outline
 
 Diese nützliche Erweiterung bringt unter anderem den "AL Object Browser" mit sich.
