@@ -23,7 +23,7 @@ Sie beinhaltet unteranderem:
 
 * Unterstützung durch IntelliSense, Syntax hervorheben und Formatierung
 * Snippets für die folgenden Objekte
-* * Codeunit
+* Test* Codeunit
 * * Control Addins
 * * Pages
 * * Page Customization
