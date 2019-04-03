@@ -21,23 +21,23 @@ Hier ist eine Liste mit hilfreichen Erweiterungen und eine kurze Beschreibung vo
 Diese Erweiterungen ermöglicht es Visual Studio Code AL-Code zu verstehen und mit diesem Extension für Dynamics 365 Business Central zu schreiben.  
 Sie beinhaltet unteranderem:  
 
-- Unterstützung durch IntelliSense, Syntax hervorheben und Formatierung
-- Snippets für die folgenden Objekte
-- Test 
-- Codeunit
--- Control Addins
--- Pages
--- Page Customization
--- Page Extension
--- Profiles
--- Queries
--- Reports
--- Tables
--- Table Extension
---  XmlPorts
-- Finden aller Referenzen (Shift+F12)
-- Automatisches Erstellen der `app.json` und `launch.json` Dateien
-- und weitere Funktionen
+1. * * - Unterstützung durch IntelliSense, Syntax hervorheben und Formatierung
+1. * * - Snippets für die folgenden Objekte
+1. * * - Test 
+1. * * - Codeunit
+1. * * -- Control Addins
+1. * * -- Pages
+1. * * -- Page Customization
+1. * * -- Page Extension
+1. * * -- Profiles
+1. * * -- Queries
+1. * * -- Reports
+1. * * -- Tables
+1. * * -- Table Extension
+1. * * --  XmlPorts
+1. * * - Finden aller Referenzen (Shift+F12)
+1. * * - Automatisches Erstellen der `app.json` und `launch.json` Dateien
+1. * * - und weitere Funktionen
 
 
 # 4. AL Code Outline
