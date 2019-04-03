@@ -43,10 +43,16 @@ Teil 2:
 Teil 3:  
 -New Table Extension  
 
-Im ersten Teil lässt sich das Objekt direkt im Webclient ausführen.  
+Der erste Abschnitt ist verfügbar für Tabellen, Seiten und Berichten und führt das gewählte Objekt direkt im Webclient aus.  
 ![Bild Optionsauswahl](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Bild%20Otionsauswahl.PNG)  
 ![Web Client Portabfrage](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Bild%20Otionsauswahl_2.PNG)  
 ![Bild des WebClients](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Bild%20im%20Webclient.PNG)  
-Im zweiten Teil lässt sich basierend auf dem ausgewähltem Objekt ein neues Objekt erstellen  
-
-Im dritten Teil lässt zu dem ausgewähltem Objekt eine Extension erstellen (nur bei Table- und Page-Objekten)
+Der zweite Abschnitt ist bei Auswahl einer Tabelle verfügbar und ermöglicht es nach Eingabe einer ID und eines Namens das ausgewählte Objekt basierend auf der ausgewählten Tabelle erstellen  
+![CardPage erstellen](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/ObjektBrowser_CardPageErstellen.PNG)  
+![Bild der ID Abfrage](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/ObjektBrowser_CardPageErstellenIDAbfrage.PNG)  
+![Bild der Namens Abfrage](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/ObjektBrowser_CardPageErstellenNamensabfrage.PNG)  
+![Bild des neuen Objektes](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/ObjektBrowser_CardPageErstellenFertigesObjekt.PNG)  
+Der dritte Abschnitt ist für Tabellen bzw. Seiten wählbar und erstellt basierend auf diesen eine Extension für das Objekt. Ebenso wie bei den Aktionen in mittleren Teil müssen auch hier zunächst eine ID und ein Name angegeben werden.  
+![Pageextension ID Abfrage](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/ObjektBrowser_PageExtensionErstellenIDAbfrage.PNG)  
+![Pageextension Namens Abfrage](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/ObjektBrowser_PageExtensionErstellenNamensabfrage.PNG)  
+![Bild der Pageextension](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/ObjektBrowser_PageExtensionErstellenFertigesObjekt.PNG)  
