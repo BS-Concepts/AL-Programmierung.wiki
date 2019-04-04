@@ -21,6 +21,8 @@ Hier ist eine Liste mit hilfreichen Erweiterungen und eine kurze Beschreibung vo
 Diese Erweiterungen ermöglicht es Visual Studio Code AL-Code zu verstehen und mit diesem Extension für Dynamics 365 Business Central zu schreiben.  
 Sie beinhaltet unteranderem:  
 
+-Unterstützung durch IntelliSense, Syntax hervorheben und Formatierung  
+-Snippets für die folgenden Objekte  
 1. * * - Unterstützung durch IntelliSense, Syntax hervorheben und Formatierung
 1. * * - Snippets für die folgenden Objekte
 1. * * - Test 
