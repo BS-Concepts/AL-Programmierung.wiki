@@ -23,6 +23,8 @@ Sie beinhaltet unteranderem:
 
 -Unterstützung durch IntelliSense, Syntax hervorheben und Formatierung  
 -Snippets für die folgenden Objekte  
+--Codeunit  
+--Control Addins  --Pages  --Page Customization  --Page Extension  --Profiles  --Queries  --Reports  --Tables  --Table Extension  --XmlPorts  -Finden aller Referenzen (Shift+F12) -automatisches Erstellen der `app.json` und `launch.json` Dateien  -und weitere Funktionen
 1. * * - Unterstützung durch IntelliSense, Syntax hervorheben und Formatierung
 1. * * - Snippets für die folgenden Objekte
 1. * * - Test 
