@@ -34,7 +34,7 @@ Sie beinhaltet unteranderem:
 ----Tables  
 ----Table Extension  
 ----XmlPorts  
---Finden aller Referenzen (Shift+F12) 
+--Finden aller Referenzen (Shift+F12)  
 --automatisches Erstellen der `app.json` und `launch.json` Dateien  
 --und weitere Funktionen
 
