@@ -10,6 +10,8 @@ einzigartige Identifikationnummer für dieses Projekt
 Name des Projektes bzw. der Erweiterung  
 (4) "publisher":
 Name des Projektpublishers  
+(5) "Brief":
+Kurzbeschreibung der Erweiterung
 (6) "description":
 Beschreibung der Anwendungserweiterung  
 (7) "version":
@@ -22,6 +24,13 @@ Eingetragen wird dies durch die folgenden Werte (ID, Name, Publisher und Version
 Gibt an in welchem Bereich sich die ID's der erstellten Objekte bewegen dürfen.  
 (22) "runtime":
 Gibt die Business Central Version an, die verwendet wird.  
+
+Weitere Optionen:
+"idRanges": Angabe verschiedener ID Bereiche  
+`"idRanges": [{"from": 50100, "to":50200},{"from": 50202,"to": 50300}]`  
+"showMyCode": Ermöglicht es den Source Code der Extension herunterzuladen  
+"target": Extension (Standard) oder Internal (ermöglicht Zugriff auf ansonsten gesperrte APIs)
+"contextSensitiveHelpUrl"
 
 ***
 Mehr im [Microsoft Docs Artikel](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-json-files#Appjson)
