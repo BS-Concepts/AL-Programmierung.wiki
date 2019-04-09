@@ -14,6 +14,6 @@ Sammlung von Befehlen in VS-Code die über die Tastatur ausgeführt werden könn
 **Strg** + **F4** --> schließt den aktuellen Editor  
 ***
 **F5** --> Startet den Debugger und veröffentlicht das Projekt  
-**F8** --> Springt zum nächsten Problem im Code
-**F9** --> Setzt einen Breakpoint
+**F8** --> Springt zum nächsten Problem im Code  
+**F9** --> Setzt einen Breakpoint  
 **F7** --> Lädt den Source Code herunter
