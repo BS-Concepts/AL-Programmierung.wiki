@@ -16,10 +16,12 @@ o	Name des Publishers
 o	Version des App-Packages  
 -	idRange / idRanges  
 -	runtime  
-Die folgenden Angaben sind unter bestimmten Umständen notwendig:  
+
+Bedingt notwendige Angaben:  
 -	platform (wenn die Extension sich auf Systemtabellen bezieht)  
 -	application (wenn die Extension Objekte der Basisanwendung erweitert)  
-Die folgenden Angaben sind notwendig, wenn die Extension auf Appsource veröffentlicht werden soll:  
+
+Notwendige Angaben für AppSource:  
 -	Brief  
 o	kurze Beschreibung der Erweiterung  
 -	description  
