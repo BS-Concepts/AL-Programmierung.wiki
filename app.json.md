@@ -4,33 +4,36 @@ Beispiel einer app.json Datei
 
 ![app.json Datei](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/app.json.png)
 
-(2) "id":
-einzigartige Identifikationnummer für dieses Projekt  
-(3) "name":
-Name des Projektes bzw. der Erweiterung  
-(4) "publisher":
-Name des Projektpublishers  
-(5) "Brief":
-Kurzbeschreibung der Erweiterung
-(6) "description":
-Beschreibung der Anwendungserweiterung  
-(7) "version":
-Version der Anwendungserweiterung  
-(14) "dependencies":
-Hier steht ob das Projekt von Objekten anderer Projekte abhängig ist (auf diese zugreift).
-Eingetragen wird dies durch die folgenden Werte (ID, Name, Publisher und Version) der zugegriffenen App.  
-![](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/dependencies.PNG)  
-(18) "idRange":
-Gibt an in welchem Bereich sich die ID's der erstellten Objekte bewegen dürfen.  
-(22) "runtime":
-Gibt die Business Central Version an, die verwendet wird.  
+Die Angaben in dieser Datei lassen sich wie folgt kategorisieren.
+Notwendige Angaben:
+-	Id
+-	Name
+-	Publisher
+-	Version
+-	idRange / idRanges
+-	runtime
 
-Weitere Optionen:
-"idRanges": Angabe verschiedener ID Bereiche  
-`"idRanges": [{"from": 50100, "to":50200},{"from": 50202,"to": 50300}]`  
-"showMyCode": Ermöglicht es den Source Code der Extension herunterzuladen  
-"target": Extension (Standard) oder Internal (ermöglicht Zugriff auf ansonsten gesperrte APIs)
-"contextSensitiveHelpUrl"
+Bedingt notwendige Angaben:
+-	platform (wenn die Extension sich auf Systemtabellen bezieht)
+-	application (wenn die Extension Objekte der Basisanwendung erweitert)
+
+Für AppSource notwendige Angaben:
+-	brief
+-	description
+-	privacyStatement
+-	EULA
+-	Help
+-	Logo
+-	contextSensitiveHelpUrl
+
+Weitere Angaben:
+-	url
+-	dependencies
+-	scrennshots
+-	showMyCode
+-	target
+-	helpBaseUrl
+-	supportedLocales
 
 ***
 Mehr im [Microsoft Docs Artikel](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-json-files#Appjson)
