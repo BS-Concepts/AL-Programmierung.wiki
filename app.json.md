@@ -7,6 +7,7 @@ Beispiel einer app.json Datei
 Die Angaben in dieser Datei lassen sich wie folgt kategorisieren.
 Notwendige Angaben:
 -	Id
+* einzigartige ID der Erweiterung
 -	Name
 -	Publisher
 -	Version
