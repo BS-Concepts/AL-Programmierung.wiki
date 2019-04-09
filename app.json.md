@@ -44,6 +44,6 @@ o	Relativer Pfad zu Screenshots
 -	target
 -	helpBaseUrl
 -	supportedLocales
-
+-       test
 ***
 Mehr im [Microsoft Docs Artikel](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-json-files#Appjson)
