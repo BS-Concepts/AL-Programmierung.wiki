@@ -16,11 +16,11 @@ o	Name des Publishers
 o	Version des App-Packages  
 -	idRange / idRanges  
 -	runtime  
-
+***
 Bedingt notwendige Angaben:  
 -	platform (wenn die Extension sich auf Systemtabellen bezieht)  
 -	application (wenn die Extension Objekte der Basisanwendung erweitert)  
-
+***
 Notwendige Angaben für AppSource:  
 -	Brief  
 o	kurze Beschreibung der Erweiterung  
@@ -35,6 +35,7 @@ o	URL zu einer Onlinebeschreibung der Erweiterung, kenn der gleiche wie für `co
 -	Logo  
 o	Logo für das App-Package (relativ von dessen Stammverzeichnis aus)  
 -	contextSensitiveHelpUrl  
+***
 Weitere Angaben:  
 -	url  
 o	URL des Erweiterungpackages  
