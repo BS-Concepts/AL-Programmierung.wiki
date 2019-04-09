@@ -7,30 +7,39 @@ Beispiel einer app.json Datei
 Die Angaben in dieser Datei lassen sich wie folgt kategorisieren.
 Notwendige Angaben:
 -	Id
-* einzigartige ID der Erweiterung
+o	Einzigartige ID der Erweiterung
 -	Name
+o	Einzigartiger Name der Erweiterung
 -	Publisher
+o	Name des Publishers
 -	Version
+o	Version des App-Packages
 -	idRange / idRanges
 -	runtime
-
-Bedingt notwendige Angaben:
+Die folgenden Angaben sind unter bestimmten Umständen notwendig:
 -	platform (wenn die Extension sich auf Systemtabellen bezieht)
 -	application (wenn die Extension Objekte der Basisanwendung erweitert)
-
-Für AppSource notwendige Angaben:
+Die folgenden Angaben sind notwendig, wenn die Extension auf Appsource veröffentlicht werden soll:
 -	brief
+o	kurze Beschreibung der Erweiterung
 -	description
+o	ausführliche Beschreibung der Erweiterung
 -	privacyStatement
+o	URL zum privacy statement der Erweiterung
 -	EULA
+o	URL zu den Lizenzbestimmungen der Erweiterung
 -	Help
+o	URL zu einer Onlinebeschreibung der Erweiterung, kenn der gleiche wie für `contextSensitiveHelpUrl` sein
 -	Logo
+o	Logo für das App-Package (relativ von dessen Stammverzeichnis aus)
 -	contextSensitiveHelpUrl
-
 Weitere Angaben:
 -	url
--	dependencies
--	scrennshots
+o	URL des Erweiterungpackages
+-	Dependencies
+o	Liste der Abhängigkeiten dieses Erweiterungspackages
+-	Scrennshots
+o	Relativer Pfad zu Screenshots
 -	showMyCode
 -	target
 -	helpBaseUrl
