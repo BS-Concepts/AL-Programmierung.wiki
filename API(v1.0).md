@@ -22,19 +22,19 @@ Hierfür wird zunächst ein neues Projekt in VS-Code geöffnet in dem eine Tabel
 Zusätzlich wird noch eine weitere Seite erstellt, auf der die Details für die Schnittstelle angegeben werden.
 
 
-1. Erstellen der Demotabelle
-![API_DemoTabelle](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/API_DemoTabelle.PNG)
-2. Erstellen der Seite vom Typ Liste (zum Erfassen von Daten)
-![API_DemoListe](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/API_DemoListe.PNG)
-3. Erstellen der Schnittstelle
-![API_Schnittstelle](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/API_Schnittstelle.PNG)
-4. Projekt in der Sandbox veröffentlichen und Tabelle mit Daten füllen
-![API_DemoTabelle_mitDaten](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/API_DemoTabelle_mitDaten.PNG)
-5. Benutzerkarte in Business Central aufrufen und Webdienstschlüssel erstellen
-![Webdienstschlüssel erzeugen](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Webdienstschlüssel%20erzeugen.PNG)
-6. In Postman im Autorisierungstab den benutzer und dazugehörigen Schlüssel eingeben
-![PostmanAutorisierung](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/PostmanAutorisierung.PNG)
-7. Mit dem Programm Postman auf die Schnittstelle zugreifen
-![SchnittstellenAbfrage](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Schnittstellenabfrage.PNG)
+1. Erstellen der Demotabelle  
+![API_DemoTabelle](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/API_DemoTabelle.PNG)  
+2. Erstellen der Seite vom Typ Liste (zum Erfassen von Daten)  
+![API_DemoListe](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/API_DemoListe.PNG)  
+3. Erstellen der Schnittstelle  
+![API_Schnittstelle](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/API_Schnittstelle.PNG)  
+4. Projekt in der Sandbox veröffentlichen und Tabelle mit Daten füllen  
+![API_DemoTabelle_mitDaten](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/API_DemoTabelle_mitDaten.PNG)  
+5. Benutzerkarte in Business Central aufrufen und Webdienstschlüssel erstellen  
+![Webdienstschlüssel erzeugen](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Webdienstschlüssel%20erzeugen.PNG)  
+6. In Postman im Autorisierungstab den benutzer und dazugehörigen Schlüssel eingeben  
+![PostmanAutorisierung](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/PostmanAutorisierung.PNG)  
+7. Mit dem Programm Postman auf die Schnittstelle zugreifen  
+![SchnittstellenAbfrage](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Schnittstellenabfrage.PNG)  
 
 Weitere Informationen hierzu gibt es in [dieser](https://docs.microsoft.com/en-us/dynamics-nav/api-reference/v1.0/endpoints-apis-for-dynamics) Microsoft Dokumentation.
