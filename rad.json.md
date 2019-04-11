@@ -27,6 +27,6 @@ in der RAD-Datei befinden sich keine Änderungen
 Nun ändern wir das `page`-Objekt  
 ![Demo Seite_v2](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/RadDemoSeite_v2.PNG)  
 und kompilieren mit **Alt** + **F5**  
-![rad.json 2](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/RadDatei 2.PNG)  
+![rad.json 2](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/RadDatei%202.PNG)  
 
 Weiter Informationen dazu in den [Microsoft Docs](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-rad-publishing)
