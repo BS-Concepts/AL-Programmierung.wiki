@@ -16,4 +16,4 @@ und
 - Wenn viele Dateien geändert wurde und VS-Code ohne eine `build`-, `publish`- oder `debug`-Aktion geschlossen wird, gehen die RAD Änderungen verloren.
 
 
-Weiter Informationen dazu in den ![Microsoft Docs](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-rad-publishing)
+Weiter Informationen dazu in den [Microsoft Docs](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-rad-publishing)
