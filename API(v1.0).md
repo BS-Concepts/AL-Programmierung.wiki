@@ -40,11 +40,11 @@ Zusätzlich wird noch eine weitere Seite erstellt, auf der die Details für die 
 Business Central bietet standardmäßig folgende API-Endpunkte zur Basis-API
 **Produktion**
 Liste aller APIs:  
-https://api.businesscentral.dynamics.com/v1.0/<domain>/api/beta  
+`https://api.businesscentral.dynamics.com/v1.0/<domain>/api/beta`  
 Liste der Unternehmen:  
-https://api.businesscentral.dynamics.com/v1.0/<domain>/api/beta/companies  
+`https://api.businesscentral.dynamics.com/v1.0/<domain>/api/beta/companies`  
 Liste der Artikel:  
-https://api.businesscentral.dynamics.com/v1.0/<domain>/api/beta/companies(<companyId>)/items
+`https://api.businesscentral.dynamics.com/v1.0/<domain>/api/beta/companies(<companyId>)/items`
 
 **Sandbox**
 Hierfür wir `<Domain>` durch `<sandbox Mandaten Id>/sandbox` ersetzt
