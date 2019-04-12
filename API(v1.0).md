@@ -36,5 +36,17 @@ Zusätzlich wird noch eine weitere Seite erstellt, auf der die Details für die 
 ![PostmanAutorisierung](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/PostmanAutorisierung.PNG)  
 7. Mit dem Programm Postman auf die Schnittstelle zugreifen  
 ![SchnittstellenAbfrage](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/Schnittstellenabfrage.PNG)  
+***
+Business Central bietet standardmäßig folgende API-Endpunkte zur Basis-API
+**Produktion**
+Liste aller APIs:  
+https://api.businesscentral.dynamics.com/v1.0/<domain>/api/beta  
+Liste der Unternehmen:  
+https://api.businesscentral.dynamics.com/v1.0/<domain>/api/beta/companies  
+Liste der Artikel:  
+https://api.businesscentral.dynamics.com/v1.0/<domain>/api/beta/companies(<companyId>)/items
 
+**Sandbox**
+Hierfür wir `<Domain>` durch `<sandbox Mandaten Id>/sandbox` ersetzt
+***
 Weitere Informationen hierzu gibt es in [dieser](https://docs.microsoft.com/en-us/dynamics-nav/api-reference/v1.0/endpoints-apis-for-dynamics) Microsoft Dokumentation.
