@@ -2,7 +2,7 @@ Mit diesen beiden Funktionen ist es möglich Einblick in den Code des ausgewähl
 
 # Go to Definition
 Diese Funktion wird durch rechtsklick auf das gewünschte Objekt und Auswahl von `Go to Definition`
-![Objektoptionen](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/OptionenObjekt.PNG)
+![Objektoptionen](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/OptionenObjekt.PNG)  
 oder durch drücken von `F12` bei ausgewähltem Objekt ausgeführt.
 
 Daraufhin öffnet sich eine neue Seite im Editor, in dem das Objekt angezeigt wird.
