@@ -2,7 +2,7 @@ In der `app.json`-Datei befinden sich Informationen zu der Anwendungserweiterung
 
 Beispiel einer app.json Datei
 
-![app.json Datei](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/app.json.png)
+![app.json Datei](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/app.json2.png)
 
 Die Angaben in dieser Datei lassen sich wie folgt kategorisieren.  
 ***
