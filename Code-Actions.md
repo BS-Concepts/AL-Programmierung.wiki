@@ -1,0 +1,2 @@
+Code Actions ist eine Funktion von VS-Code die für Fehler im Code Korrekturvorschläge anbietet.
+Diese Funktion ist allerdings noch nicht voll ausgereift, bez. geben die Debug-Konsole und IntelliSense mehr und hilfreichere Informationen.
