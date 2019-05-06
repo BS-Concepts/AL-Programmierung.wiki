@@ -11,3 +11,15 @@ Dies ist durch anklicken des Ordnersymbols in der Zeile des Projektes ![Projektz
 
 ## Zwischen Projekten
 1. Der Standardmäßige Bezug zu Objekten läuft über deren Namen und nicht über die ID
+
+
+***
+Property: UseAdditionalSearchTerms  
+
+Da das "menusuite"-Objekt nicht mehr existiert ist die "Tell me"-Suchfunktion essentiell zur Navigation.  
+Um die Navigation zu erleichtern haben Objekte (wie Pages, Reports etc.) die Eigenschaft "AdditionalSearchTerms" mit der weitere Begriffe angegeben werden können die als Suchergebnis diese Seite haben.
+
+Diese Funktion kann in der "Navsettings.json"-Datei de/aktiviert werden.
+
+
+Hinweis: Diese Funktion scheint bei Pageextension aktuell nicht zu funktionieren.
