@@ -11,3 +11,8 @@ Dies ist durch anklicken des Ordnersymbols in der Zeile des Projektes ![Projektz
 
 ## Zwischen Projekten
 1. Der Standardmäßige Bezug zu Objekten läuft über deren Namen und nicht über die ID
+
+## Zwischen Versionsänderungen
+Es kann vorkommen, dass sich durch Microsoft die Bezeichnungen der "Control" geändert haben und eigene Extensions somit Fehlermeldungen verursachen können.  
+Um dies zu beheben, muss nur die Bezeichnung der "Control" angepasst werden.  
+In der Cloud gilt hierbei, dass man sobald man über diese Änderung in einer kommenden Version informiert wird, sich die Symbols dieser Version runterladen muss und zusammen mit diesen die Extension erstellen kann. Beim hochladen sollte man anschließend die Option "Aktivieren beim nächsten Update" auswählen.
