@@ -13,7 +13,9 @@ Hinweis: Bei Pageextension funktioniert diese Eigenschaft nicht !!!
 Es wurde ein kleines Extension-Projekt mit einer Page und einer Pageextension erstellt.   
 ![neue Page](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/AST001.PNG)   
 ![Pageextension](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/AST002.PNG)  
-die Seite kann mit dem zusätzlichen Suchbegriff gefunden werden.  
+
+Die Seite kann mit dem zusätzlichen Suchbegriff gefunden werden.  
 ![Suche der Seite](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/AST003.PNG)  
-der in der Pageextension definierte Suchbegriff liefert allerdings kein Ergebnis  
+
+Der in der Pageextension definierte Suchbegriff dagegen, liefert allerdings kein Ergebnis  
 ![Suche der Seitenergänzung](https://github.com/BS-Concepts/AL-Programmierung/blob/master/Bilder/AST004.PNG)  
